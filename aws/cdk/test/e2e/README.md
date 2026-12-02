@@ -64,3 +64,4 @@ Run `run.ts` locally with credentials for your own account (see above), or run t
 1. Deploy `ci-role.yaml` with `Repository=<you>/observability-stack`.
 2. Create the `cdk-e2e` environment in your fork, limited to the branches you run from.
 3. Set `E2E_ROLE_ARN` and `E2E_REGION` in your fork, then run the workflow from its Actions tab.
+
